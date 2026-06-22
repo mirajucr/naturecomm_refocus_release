@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+checkpoints_reviewer/
+REVIEW_RELEASE_ASSETS.md
+outputs/*
+!outputs/.gitkeep
+checkpoints/*.ckpt
+checkpoints/vit-mae-large/

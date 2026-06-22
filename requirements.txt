@@ -1,0 +1,13 @@
+numpy==2.2.5
+Pillow==11.1.0
+opencv-python==4.11.0.86
+scikit-image==0.25.0
+lpips==0.1.4
+pyiqa==0.1.14.1
+transformers==4.37.2
+timm==1.0.15
+safetensors==0.5.2
+huggingface-hub==0.28.1
+tqdm==4.67.1
+requests==2.32.4
+PyYAML==6.0.2
